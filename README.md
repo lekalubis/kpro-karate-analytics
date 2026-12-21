@@ -74,9 +74,9 @@ disertakan dalam repositori.
 Petunjuk inisialisasi database dari instalasi baru
 masih perlu dilengkapi.
 
-## Pengembang
+## Developer
 
-Leica Al Humaira Lubis
-Program Studi S1 Ilmu Komputer
+**Leica Al Humaira Lubis (221401027)**  
+Program Studi S1 Ilmu Komputer  
+Fakultas Ilmu Komputer dan Teknologi Informasi  
 Universitas Sumatera Utara
-2026

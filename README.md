@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# K-PRO | Analitik Performa Karate
 
-## Getting Started
+Prototipe sistem analisis performa dan pemeringkatan atlet
+karate berbasis web yang berfokus pada nomor pertandingan
+kumite.
 
-First, run the development server:
+## Deskripsi
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Sistem ini dikembangkan untuk mendukung pengelolaan data
+pertandingan, pemantauan perkembangan performa atlet,
+pemeringkatan berdasarkan kategori, serta evaluasi
+oleh pelatih.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Fitur Utama
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Autentikasi pengguna
+- Pengaturan hak akses berdasarkan peran
+- Manajemen data atlet dan kategori
+- Manajemen kejuaraan dan peserta
+- Pencatatan hasil pertandingan AKA dan AO
+- Analisis statistik performa atlet
+- Visualisasi perkembangan performa
+- Analisis distribusi teknik Yuko, Waza-ari, dan Ippon
+- Pemeringkatan atlet berdasarkan kategori
+- Evaluasi atlet oleh pelatih
+- Manajemen penugasan pelatih
+- Pengelolaan foto profil atlet
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Hak Akses Pengguna
 
-## Learn More
+| Peran | Hak Akses |
+|---|---|
+| Administrator | Mengelola data dan pengguna sistem |
+| Pelatih | Memantau serta mengevaluasi atlet binaan |
+| Atlet | Melihat performa pribadi, ranking, dan evaluasi yang dibagikan |
 
-To learn more about Next.js, take a look at the following resources:
+## Teknologi
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Node.js
+- SQLite
+- Git
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Struktur Proyek
 
-## Deploy on Vercel
+- app/ : Halaman dan logika aplikasi
+- app/components/ : Komponen antarmuka
+- app/lib/ : Pengelolaan database dan autentikasi
+- app/v2/ : Modul utama aplikasi
+- scripts/ : Skrip pengelolaan database
+- public/ : Aset statis
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Menjalankan Aplikasi
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Setelah dependensi dan database lokal yang sesuai tersedia,
+jalankan perintah berikut:
+
+    npm run dev
+
+Akses aplikasi melalui:
+
+    http://127.0.0.1:3000/v2/login
+
+## Status Pengembangan
+
+Aplikasi dikembangkan sebagai prototipe dan diuji
+menggunakan data simulasi pada lingkungan lokal.
+
+Database, foto atlet, dan kredensial pengguna tidak
+disertakan dalam repositori.
+
+Petunjuk inisialisasi database dari instalasi baru
+masih perlu dilengkapi.
+
+## Pengembang
+
+Leica Al Humaira Lubis
+Program Studi S1 Ilmu Komputer
+Universitas Sumatera Utara
+2026
